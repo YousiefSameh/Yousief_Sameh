@@ -1,0 +1,37 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+Allow: /blog/
+Allow: /projects/
+Allow: /about/
+Allow: /contact/
+
+# Sitemap
+Sitemap: https://yousiefsameh.vercel.app/sitemap.xml
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Allow: /*.js$
+Allow: /*.css$
+
+User-agent: Bingbot
+Allow: /
+Allow: /*.js$
+Allow: /*.css$
+
+User-agent: Yandexbot
+Allow: /
+
+# Prevent crawling of certain directories
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /draft/
+Disallow: /private/
+
+# Crawl delay for rate limiting
+Crawl-delay: 10
+
+# Host
+Host: https://yousiefsameh.vercel.app
